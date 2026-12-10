@@ -1,0 +1,328 @@
+{
+  "sensor_model": {
+    "sigma_r_b_per_m": 0.0034589934674880835,
+    "sigma_b_deg": 0.017718922617670618,
+    "bias_c_per_m": 0.004556579443950659
+  },
+  "accuracy_vs_distance": [
+    {
+      "distance_m": 0.5,
+      "detection_rate": 0.9,
+      "range_bias_m": 0.0005969606956797545,
+      "range_std_m": 0.00027438851067551823,
+      "bearing_std_deg": 0.007940459434453028
+    },
+    {
+      "distance_m": 1.0,
+      "detection_rate": 1.0,
+      "range_bias_m": 0.003175893464774357,
+      "range_std_m": 0.00228940835891908,
+      "bearing_std_deg": 0.014365070775152085
+    },
+    {
+      "distance_m": 1.5,
+      "detection_rate": 1.0,
+      "range_bias_m": 0.006555718937186945,
+      "range_std_m": 0.006025431583454897,
+      "bearing_std_deg": 0.016385039888113868
+    },
+    {
+      "distance_m": 2.0,
+      "detection_rate": 1.0,
+      "range_bias_m": 0.014755586164009475,
+      "range_std_m": 0.011516862954823744,
+      "bearing_std_deg": 0.01720126489087855
+    },
+    {
+      "distance_m": 2.5,
+      "detection_rate": 0.9866666666666667,
+      "range_bias_m": 0.02429879202563466,
+      "range_std_m": 0.02152505674351371,
+      "bearing_std_deg": 0.01771329978681252
+    },
+    {
+      "distance_m": 3.0,
+      "detection_rate": 0.96,
+      "range_bias_m": 0.04576049351305457,
+      "range_std_m": 0.03051883047092604,
+      "bearing_std_deg": 0.0180978749101314
+    },
+    {
+      "distance_m": 3.5,
+      "detection_rate": 0.9466666666666667,
+      "range_bias_m": 0.06207162130656575,
+      "range_std_m": 0.04187449977718862,
+      "bearing_std_deg": 0.020482198499499314
+    },
+    {
+      "distance_m": 4.0,
+      "detection_rate": 0.96,
+      "range_bias_m": 0.0689444937542144,
+      "range_std_m": 0.0696858232241227,
+      "bearing_std_deg": 0.020216545014388798
+    },
+    {
+      "distance_m": 4.5,
+      "detection_rate": 0.96,
+      "range_bias_m": 0.09696329988350744,
+      "range_std_m": 0.057178815203745674,
+      "bearing_std_deg": 0.01876978393596988
+    },
+    {
+      "distance_m": 5.0,
+      "detection_rate": 0.92,
+      "range_bias_m": 0.11466333937924038,
+      "range_std_m": 0.06836312190810458,
+      "bearing_std_deg": 0.017724545448528715
+    },
+    {
+      "distance_m": 5.5,
+      "detection_rate": 0.88,
+      "range_bias_m": 0.13401174668242327,
+      "range_std_m": 0.15952103264954753,
+      "bearing_std_deg": 0.017214682309163898
+    },
+    {
+      "distance_m": 6.0,
+      "detection_rate": 0.88,
+      "range_bias_m": 0.1639201801283604,
+      "range_std_m": 0.0925871803850651,
+      "bearing_std_deg": 0.019789267719177578
+    }
+  ],
+  "bias_correction_test": [
+    {
+      "distance_m": 1.0,
+      "rmse_raw_m": 0.0036513150574825665,
+      "rmse_corrected_m": 0.0031372511299570427,
+      "bias_raw_m": 0.002753072886867646,
+      "bias_corrected_m": -0.002020510032525168
+    },
+    {
+      "distance_m": 2.0,
+      "rmse_raw_m": 0.01826368262446139,
+      "rmse_corrected_m": 0.011883247882764824,
+      "bias_raw_m": 0.014536399467006036,
+      "bias_corrected_m": -0.004674490985381628
+    },
+    {
+      "distance_m": 3.0,
+      "rmse_raw_m": 0.05829580145804205,
+      "rmse_corrected_m": 0.032927287795288196,
+      "bias_raw_m": 0.04755065425403343,
+      "bias_corrected_m": 0.0033451235511459997
+    },
+    {
+      "distance_m": 4.0,
+      "rmse_raw_m": 0.09654327671881803,
+      "rmse_corrected_m": 0.06668819234465158,
+      "bias_raw_m": 0.0683845675641553,
+      "bias_corrected_m": -0.01048971683669224
+    },
+    {
+      "distance_m": 5.0,
+      "rmse_raw_m": 0.1332997897891196,
+      "rmse_corrected_m": 0.06504105925742319,
+      "bias_raw_m": 0.11483728127153053,
+      "bias_corrected_m": -0.009344238868089692
+    },
+    {
+      "distance_m": 6.0,
+      "rmse_raw_m": 0.18813551018277758,
+      "rmse_corrected_m": 0.0867239451434187,
+      "bias_raw_m": 0.16499396473650496,
+      "bias_corrected_m": -0.014805384365453242
+    }
+  ],
+  "accuracy_vs_angle": [
+    {
+      "yaw_deg": 0.0,
+      "detection_rate": 1.0,
+      "range_rmse_m": 0.014267065533041091
+    },
+    {
+      "yaw_deg": 5.0,
+      "detection_rate": 1.0,
+      "range_rmse_m": 0.014335070233020565
+    },
+    {
+      "yaw_deg": 10.0,
+      "detection_rate": 1.0,
+      "range_rmse_m": 0.017162726190909038
+    },
+    {
+      "yaw_deg": 15.0,
+      "detection_rate": 1.0,
+      "range_rmse_m": 0.01583304891994424
+    },
+    {
+      "yaw_deg": 20.0,
+      "detection_rate": 1.0,
+      "range_rmse_m": 0.016577462270617863
+    },
+    {
+      "yaw_deg": 25.0,
+      "detection_rate": 1.0,
+      "range_rmse_m": 0.01693540488850353
+    },
+    {
+      "yaw_deg": 30.0,
+      "detection_rate": 1.0,
+      "range_rmse_m": 0.01615027002347858
+    },
+    {
+      "yaw_deg": 35.0,
+      "detection_rate": 1.0,
+      "range_rmse_m": 0.0157418081828118
+    },
+    {
+      "yaw_deg": 40.0,
+      "detection_rate": 1.0,
+      "range_rmse_m": 0.009386031602351344
+    },
+    {
+      "yaw_deg": 45.0,
+      "detection_rate": 1.0,
+      "range_rmse_m": 0.013305724933933208
+    },
+    {
+      "yaw_deg": 50.0,
+      "detection_rate": 1.0,
+      "range_rmse_m": 0.01806211169427113
+    },
+    {
+      "yaw_deg": 55.0,
+      "detection_rate": 1.0,
+      "range_rmse_m": 0.02046344244298188
+    },
+    {
+      "yaw_deg": 60.0,
+      "detection_rate": 1.0,
+      "range_rmse_m": 0.02220163621391719
+    },
+    {
+      "yaw_deg": 65.0,
+      "detection_rate": 1.0,
+      "range_rmse_m": 0.01695404276709951
+    },
+    {
+      "yaw_deg": 70.0,
+      "detection_rate": 1.0,
+      "range_rmse_m": 0.004429674586527862
+    },
+    {
+      "yaw_deg": 75.0,
+      "detection_rate": 0.0,
+      "range_rmse_m": NaN
+    }
+  ],
+  "robustness": {
+    "blurs": [
+      0,
+      0.5,
+      1,
+      1.5,
+      2,
+      2.5,
+      3
+    ],
+    "noises": [
+      0,
+      5,
+      10,
+      20,
+      30,
+      40
+    ],
+    "detection_rate": [
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.9666666666666667,
+        0.9666666666666667
+      ],
+      [
+        1.0,
+        0.9666666666666667,
+        0.9666666666666667,
+        0.7666666666666667,
+        0.8,
+        0.7666666666666667
+      ],
+      [
+        0.6666666666666666,
+        0.4666666666666667,
+        0.5333333333333333,
+        0.43333333333333335,
+        0.36666666666666664,
+        0.2
+      ],
+      [
+        0.0,
+        0.0,
+        0.06666666666666667,
+        0.03333333333333333,
+        0.03333333333333333,
+        0.06666666666666667
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  "calibration_vs_views": [
+    {
+      "views": 5,
+      "fx_error_pct": 0.48673266285503586,
+      "cx_error_px": 2.11667535790873,
+      "rms_px": 0.18829525227797062
+    },
+    {
+      "views": 8,
+      "fx_error_pct": 0.17746789964528867,
+      "cx_error_px": 2.61529711828008,
+      "rms_px": 0.18567749347736476
+    },
+    {
+      "views": 12,
+      "fx_error_pct": 0.16598777941245166,
+      "cx_error_px": 1.6245545105341421,
+      "rms_px": 0.18775103456889944
+    },
+    {
+      "views": 20,
+      "fx_error_pct": 0.14457473872866633,
+      "cx_error_px": 1.0979786506706546,
+      "rms_px": 0.19216372586214397
+    },
+    {
+      "views": 30,
+      "fx_error_pct": 0.044287629607682295,
+      "cx_error_px": 0.590497539250714,
+      "rms_px": 0.18319423945962748
+    }
+  ]
+}
